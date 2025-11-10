@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Portfolio de Wilfried Oupoh</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="fixed-top navbar navbar-expand-lg w-100">
+                <div class="d-flex justify-content-between  align-items-center  w-100">
+
+                    <!-- Portfolio en guise de logo sur la gauche -->
+                    <a class="navbar-brand " href="#"><span class="fw-medium fs-1 fw-medium">Port</span><span
+                            class="fs-4">folio</span></a>
+
+
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+
+
+                    <!-- Liens de navigation centrés -->
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <div class="navbar-nav d-flex flex-row gap-3 fw-medium fs-">
+                            <a class="nav-link" href="#">Acceuil</a>
+                            <a class="nav-link" href="#about">À Propos de Moi</a>
+                            <a class="nav-link" href="#projects">Mes Projets</a>
+                            <a class="nav-link" href="#skills">Compétences</a>
+                            <a class="nav-link" href="#contact">Me Contacter</a>
+                        </div>
+
+
+                        <!-- Icone GitHub à droite -->
+
+                    </div>
+                    <div class="git-hubb">
+                        <a href="https://github.com/johnwizi13   " target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                    </div>
+
+
+                </div>
+            </nav>
+
+            <div class="main">
+                <div class="text">
+                    <h2 class="mb-3 fs-1">Hello, je suis</h2>
+                    <h1 class="mb-3 name">Wilfried <span>Oupoh</span></h1>
+                    <h3 class="h3 fs-1">Je suis <span id="typed-text"></span> Developpeur Full-Stack</h3>
+
+
+                    <div class="mylink mt-5">
+                        <a href="https://www.facebook.com/john.wizi.90" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i></a>
+                        <a href="mailto:johnwizi007@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://github.com/johnwizi13   " target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href=""><i class="fas fa-camera"></i></a>
+                        <a href="https://www.linkedin.com/in/wilfried-oupoh-740160254/" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+
+                    </div>
+
+                    <a href="./cv/Abdulrahman_Karam_CV.pdf" download class="btn">Télécharger Mon CV</a>
+
+
+                </div>
+                <!-- Photo de présentation -->
+                <div class="img mt-5">
+                    <img src="imgs/IMG_1537.PNG" alt="">
+                </div>
+            </div>
+
+        </div>
+
+
+    </header>
+
+    <article id="about" class="about">
+        <div class="container">
+            <!-- Photo à propos de moi -->
+            <div class="image-about hidden">
+                <img src="./imgs/IMG_4543 2.PNG" alt="">
+            </div>
+            <div class="text-about hidden">
+                <h2 class="h2 hidden">À propos <span>de Moi</span></h2>
+                <h4 class="h4 hidden">Développeur Full-Stack</h4>
+                <p>
+                    Je m’appelle Wilfried Oupoh, développeur full-stack JavaScript passionné, spécialisé dans la conception et le développement d’applications web modernes, performantes et intelligentes. Je maîtrise les technologies clés du développement web comme HTML, CSS, JavaScript, React, Node.js, Express et MongoDB, ce qui me permet de gérer aussi bien la partie front-end que back-end d’un projet.
+                </p>
+                <p>
+                    J’ai également une expertise dans la création de sites et d’applications intelligents intégrant des agents IA, afin d’offrir des expériences interactives, personnalisées et innovantes aux utilisateurs.
+                </p>
+                <p>
+                    Avec un sens aigu du design et du détail, j’aime transformer des idées en solutions concrètes et fluides. Mon approche repose sur l’écriture d’un code clair, évolutif et bien documenté, tout en appliquant les meilleures pratiques et en restant à jour sur les dernières technologies.
+                </p>
+                <p>
+                    Que ce soit en équipe ou en autonomie, je vise toujours l’excellence et la qualité afin de livrer des solutions à fort impact. Mon objectif est de contribuer à des projets ambitieux qui allient technologie et intelligence artificielle, et de continuer à grandir en tant que développeur full-stack.
+                </p> 
+                <a href="#" class="btn">En savoir plus</a>
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <article id="projects" class="projects">
+        <h2 class="mb-5">Projets <span>Récents</span></h2>
+        <div class="cards-container">
+
+            <!-- Première fiche de projet -->
+            <div class="project-card" onclick="visitProject('project3')">
+                <img src="https://plus.unsplash.com/premium_photo-1684785618727-378a3a5e91c5?q=80&w=784&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Management System" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title">E-Commerce</h3>
+                    <button class="visit-button"
+                        onclick="window.open('https:e-commerce-iota-ten-19.vercel.app', '_blank')">
+                        Voir</button>
+
+                </div>
+
+                <div class="card-info">
+                    <div class="project-name">Wizi Store</div>
+                    <div class="project-description">Votre guichet unique pour tous vos besoins. Trouvez les meilleures offres et faites vos achats en toute simplicité.</div>
+                </div>
+            </div>
+
+
+            <!-- Deuxième fiche de projet -->
+            <div class="project-card" onclick="visitProject('project1')">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Démarrer l'application" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title">Site Internet Pour Un Restaurant</h3>
+                    <button class="visit-button"
+                        onclick="window.open('https:johnwizi13.github.io/Restaurant/', '_blank')">
+                        Voir
+                    </button>
+
+                </div>
+
+                <div class="card-info">
+                    <div class="project-name">Restaurant Chez Solange</div>
+                    <div class="project-description">Une page d'accueil élégante et interactive pour un restaurant de nourritures Africaines
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Troisième fiche de projet -->
+            <div class="project-card" onclick="visitProject('project2')">
+                <img src="https://plus.unsplash.com/premium_photo-1681487870238-4a2dfddc6bcb?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Website" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title">TO DO List</h3>
+                    <button class="visit-button"
+                        onclick="window.open('https:johnwizi13.github.io/My-ToDoList/','_blank')">
+                        Voir</button>
+                </div>
+
+                <div class="card-info">
+                    <div class="project-name">Gestionnaire de tâches</div>
+                    <div class="project-description">Gérez facilement vos tâches quotidiennes avec cette liste de tâches claire et conviviale</div>
+                </div>
+            </div>
+
+            <!-- Quatrième fiche de projet -->
+            <div class="project-card" onclick="visitProject('project1')">
+                <img src="/imgs/isawred-2wOqCVN6DOU-unsplash.jpg"
+                    alt="Démarrer l'application" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title">Site De Gestion De Parc informatique</h3>
+                    <button class="visit-button"
+                        onclick="window.open('https:johnwizi13.github.io/Gestion-De-Parc-Informatique/', '_blank')">
+                        Voir
+                    </button>
+
+                </div>
+                <div class="card-info">
+                    <div class="project-name">Gestion De Parc informatique</div>
+                    <div class="project-description">Application permettant d’inventorier, superviser et gérer les équipements et logiciels d’un parc informatique.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cinquième fiche de projet -->
+            <div class="project-card" onclick="visitProject('project1')">
+                <img src="/imgs/mariano-baraldi-IIBRFPj5LQk-unsplash.jpg"
+                    alt="Démarrer l'application" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title">Site Pour Pharmacie</h3>
+                    <button class="visit-button"
+                        onclick="window.open('https:johnwizi13.github.io/Restaurant/', '_blank')">
+                        Voir
+                    </button>
+
+                </div>
+                <div class="card-info">
+                    <div class="project-name">Pharmacie Terza</div>
+                    <div class="project-description">Application de gestion permettant le suivi des stocks, des ventes et des achats de médicaments avec alertes et rapports automatisés.
+                    </div>
+                </div>
+            </div>
+
+             <!-- Sixième fiche de projet -->
+            <div class="project-card" onclick="visitProject('project1')">
+                <img src="/imgs/m-t-uoUuGpYR79c-unsplash.jpg"
+                    alt="Démarrer l'application" class="card-image">
+
+                <div class="card-overlay">
+                    <h3 class="project-title">Site Vitrine</h3>
+                    <button class="visit-button"
+                        onclick="window.open('https:johnwizi13.github.io/Projet_Page_Atterissage_Boutique/', '_blank')">
+                        Voir
+                    </button>
+
+                </div>
+                <div class="card-info">
+                    <div class="project-name">Wizi Store</div>
+                    <div class="project-description">Plateforme e-commerce proposant un catalogue de smartphones et accessoires avec gestion du panier, des commandes et des paiements en ligne.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </article>
+
+
+    <article id="skills" class="skills">
+        <h2 class="section-title animate-on-scroll">Compétences</h2>
+        <p class="section-subtitle animate-on-scroll">Mes Expériences Techniques et professionnelles</p>
+
+        <div class="skills-grid">
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title">Programmation</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JavaScript</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>React.js</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>TailwindCSS</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="95"></div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title"> Base De Données</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>MySQL</span>
+                        <span class="skill-percentage">82%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="82"></div>
+                    </div>
+                </div>
+
+                 <div class="skill-item">
+                    <div class="skill-name">
+                        <span>MongoDB</span>
+                        <span class="skill-percentage">76%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="76"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Firebase</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="70"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category animate-on-scroll">
+                <h3 class="category-title"> Autres Compétences</h3>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Git & GitHub</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="95"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Gestion de Projet</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Résolution de Problème</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-percentage="95"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+
+    <article id="contact" class="contact">
+        <div class="container">
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/mwpnypre" method="POST">
+                <div id="successMsg" class="success">
+                    Message envoyé avec succès!
+                </div>
+
+                <h2>Me Contacter</h2>
+
+                <div class="form-group">
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit">Envoyer un messagge</button>
+            </form>
+        </div>
+    </article>
+
+
+    <footer>
+    <div class="Design text-center text-secondary">© 2025 | Tous droits réservés - Designed By <span id="texte-typed" class="text-black fw-bolder"></span></div>
+  </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+    <!--bibliothèque typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- code de configuration -->
+    <script>
+        var typed = new Typed("#typed-text", {
+            strings: ["Front-End", "Back-End",],
+            typeSpeed: 80,
+            backSpeed: 50,
+            backDelay: 1500,
+            loop: true
+        });
+        var typed = new Typed("#texte-typed",{
+            strings: ["John Wizi", "Wilfried Oupoh",],
+            typeSpeed: 100,
+            backSpeed: 50,
+            backDelay: 1500,
+            loop: true
+        });
+    </script>
+    <script>
+        window.addEventListener('scroll', function () {
+            const text = document.querySelector('.text-about');
+            const image = document.querySelector('.image-about');
+            const h4 = document.querySelector('.h4');
+            const h2 = document.querySelector('.h2');
+
+            const triggerPoint = window.innerHeight - 100;
+
+            if (text.getBoundingClientRect().top < triggerPoint) {
+                text.classList.add('show');
+            }
+
+            if (image.getBoundingClientRect().top < triggerPoint) {
+                image.classList.add('show');
+            }
+
+            if (h4.getBoundingClientRect().top < triggerPoint) {
+                h4.classList.add('show');
+            }
+
+            if (h2.getBoundingClientRect().top < triggerPoint) {
+                h2.classList.add('show');
+            }
+        });
+
+
+    </script>
+
+    <script>
+        // Fonction permettant d'animer les compétences lorsqu'elles apparaissent
+        function animateSkills() {
+            // Réinitialiser toutes les barres de progression
+            const progressBars = document.querySelectorAll('.progress-fill');
+            progressBars.forEach(bar => {
+                bar.style.width = '0%';
+            });
+
+            // Animer les objets de compétence
+            const skillItems = document.querySelectorAll('.skill-item');
+            skillItems.forEach((item, index) => {
+                setTimeout(() => {
+                    item.classList.add('animate');
+
+                    // Animer la barre de progression
+                    const progressBar = item.querySelector('.progress-fill');
+                    const percentage = progressBar.getAttribute('data-percentage');
+
+                    setTimeout(() => {
+                        progressBar.style.width = percentage + '%';
+                    }, 200);
+                }, index * 150);
+            });
+        }
+
+        // Intersection Observer pour les animations de défilement
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+
+                    // S'il s'agit d'une section de compétences, animez les compétences
+                    if (entry.target.classList.contains('skills-grid')) {
+                        setTimeout(() => {
+                            animateSkills();
+                        }, 500);
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observez tous les éléments avec la classe animate-on-scroll
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Observez également la grille de compétences
+        observer.observe(document.querySelector('.skills-grid'));
+
+        // Masquer l'indicateur de défilement après le défilement
+        let scrollTimeout;
+        window.addEventListener('scroll', () => {
+            const indicator = document.querySelector('.scroll-indicator');
+            if (window.scrollY > 100) {
+                indicator.style.opacity = '0';
+                indicator.style.transform = 'translateX(50%) translateY(50px)';
+            }
+        });
+
+        // Animation initiale au chargement de la page
+        setTimeout(() => {
+            document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                el.classList.add('visible');
+            });
+        }, 500);
+    </script>
+
+</body>
+
+</html>
